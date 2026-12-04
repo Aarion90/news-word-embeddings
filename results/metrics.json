@@ -1,0 +1,76 @@
+{
+  "n_train_docs": 120000,
+  "n_test_docs": 7600,
+  "w2v_vocab": 32284,
+  "silhouette_cosine": 0.175,
+  "neighbours": {
+    "oil": [
+      "crude",
+      "petroleum",
+      "crude_oil",
+      "oil_exports",
+      "spr",
+      "gulf_mexico"
+    ],
+    "football": [
+      "coaches",
+      "soccer_team",
+      "soccer",
+      "boys'",
+      "alumni",
+      "coach"
+    ],
+    "microsoft": [
+      "microsoft_corp",
+      "microsoft's",
+      "windows",
+      "microsofts",
+      "software_giant",
+      "nasdaq_msft"
+    ],
+    "election": [
+      "elections",
+      "presidential_election",
+      "electoral",
+      "presidential_poll",
+      "presidential_elections",
+      "polls"
+    ],
+    "virus": [
+      "worm",
+      "worms",
+      "variant",
+      "bagle",
+      "virulent",
+      "trojan"
+    ],
+    "nasa": [
+      "nasa's",
+      "shuttle",
+      "space_agency",
+      "robotic",
+      "space_shuttle",
+      "genesis"
+    ]
+  },
+  "classification": [
+    {
+      "features": "Word2Vec mean vectors (100-d)",
+      "dims": 100,
+      "test_accuracy": 0.8907,
+      "test_macro_f1": 0.8905
+    },
+    {
+      "features": "FastText mean vectors (100-d)",
+      "dims": 100,
+      "test_accuracy": 0.8895,
+      "test_macro_f1": 0.8893
+    },
+    {
+      "features": "TF-IDF 1-2 grams (sparse)",
+      "dims": 236956,
+      "test_accuracy": 0.9174,
+      "test_macro_f1": 0.9172
+    }
+  ]
+}
